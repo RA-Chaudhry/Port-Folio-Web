@@ -1,16 +1,33 @@
-# React + Vite
+# Muhammad Ramzan | AI Engineer & Python Backend Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A state-of-the-art developer portfolio designed to showcase production AI systems, Hybrid RAG pipelines (BM25 + RRF + Cross-Encoder Reranking), asynchronous distributed backend architectures (FastAPI, Celery, Redis), and SCADA industrial automation exposure.
 
-Currently, two official plugins are available:
+## ✨ Key Features
+- **Preserved Particle Network**: High-tech interactive particle polygon background with grabbing interactivity.
+- **Cybernetic Hero Section**: Floating tech badges, dynamic typing effect, live availability status (`🟢 Open to Roles`), and quick stats ribbon.
+- **Interactive System Architecture Visualizer**: Step-by-step pipeline diagrams for:
+  - *Hybrid RAG Pipeline* (BM25 + Dense + RRF + FlashRank Reranker + Multi-LLM Fallback)
+  - *DocuClip Async Video Pipeline* (FastAPI + Celery + Redis + Whisper + FFmpeg)
+  - *Voice AI Receptionist* (WebSockets + STT/TTS + PostgreSQL)
+- **Interactive CLI Terminal Simulator**: Run commands (`rag-demo`, `docuclip-demo`, `skills`, `projects`, `education`, `contact`, `cat resume.md`) directly in the browser.
+- **Production Projects Matrix**: Filterable projects with exact architectural highlights, role badges, and GitHub links.
+- **Dual Timeline (Experience & Education)**: Interactive switcher for SCADA Operations at Pakistan State Oil (PSO) Faisalabad and BS Computer Science (CGPA: 3.38 / 4.00) at GCUF.
+- **Integrated High-Resolution Resume Modal**: Instant in-browser CV preview matching the official resume, with direct "Print / Save PDF" and "Download Text" options.
+- **Direct Contact & EmailJS Integration**: Functional message form, 1-click email/phone copy with toasts, and direct WhatsApp chat integration.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend**: React 19, Vite, Vanilla CSS Design System, Lucide Icons, `@tsparticles/react`
+- **Integrations**: EmailJS Browser SDK
+- **Fonts**: Outfit, Plus Jakarta Sans, JetBrains Mono
 
-## React Compiler
+## 🚀 Running Locally
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📦 Building for Production
+```bash
+npm run build
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
